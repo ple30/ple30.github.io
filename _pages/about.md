@@ -10,7 +10,7 @@ My research interests span Natural Language Processing (NLP), Explainable AI (XA
 
 I hold a Bachelor of Science (major in Data Science) and a Master of Data Science from the University of Melbourne, Australia. Throughout my academic journey, I have been involved in various data science research and practical projects, focusing on Machine Learning and Natural Language Processing.
 
-In addition to my research and technical experience, I have over five years of academic teaching experience in STEM subjects, including more than one year of university-level teaching.
+In addition to my research and technical experience, I have over five years of academic teaching experience in STEM subjects, including 1.5 years of university-level teaching.
 
 This website serves as a portfolio of my academic background, research interests, projects, professional experience, and publications.
 
