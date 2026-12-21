@@ -1,6 +1,6 @@
 ---
 title: "Rental Market Analysis Group Project"
-excerpt: "Unimelb MAST30034:"
+excerpt: "Unimelb MAST30034: Scraping Melbourne rental listings and combining them with Victorian government data to identify the drivers of weekly rent, predict rental prices, forecast suburb rent growth with ARIMA models, rank suburbs by liveability, and present the results in an interactive Shiny dashboard."
 collection: portfolio
 date: 2024-10-30
 ---
