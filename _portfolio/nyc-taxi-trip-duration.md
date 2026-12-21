@@ -1,6 +1,6 @@
 ---
 title: "NYC Taxi Trip Duration Prediction"
-excerpt: "Unimelb MAST30034: Predicting NYC yellow taxi trip durations from pickup and dropoff locations and times, accounting for weather conditions and public holidays, with PySpark models fitted for each borough."
+excerpt: "Unimelb MAST30034: Predicting NYC yellow taxi trip durations from pickup and dropoff locations and times, accounting for weather conditions and public holidays, processing the data with **PySpark** and fitting **Linear Regression** and **Random Forest** models (**PySpark MLlib**) for each borough."
 collection: portfolio
 date: 2024-08-30
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Optimisation for Industry Group Project (Subway)"
-excerpt: "Unimelb MAST90014: Developing Mixed-Interger-Programming (MIP) models to solve for the optimal ingredient stocking of Subway and in general settings."
+excerpt: "Unimelb MAST90014: Developing **Mixed-Integer Programming (MIP)** models to solve for the optimal ingredient stocking of Subway and in general settings."
 collection: portfolio
 date: 2026-05-30
 ---
