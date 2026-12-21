@@ -4,9 +4,9 @@ excerpt: "Unimelb MAST30034: Scraping Melbourne rental listings and combining th
 collection: portfolio
 date: 2024-10-30
 ---
-- Used BeautifulSoup to scrape and extract a dataset of 1000 Melbourne rental property listings from Australian online real estate platforms
-- Preprocessed by handling missing values and standardising data formats to merge 2 large datasets
-- Implemented Python libraries such as Pandas and NumPy for feature engineering and exploratory data analysis (EDA)
-- Applied ARIMA time-series models to forecast rental price growth rates across different Melbourne suburbs and regions 
+- Scraped Melbourne rental listings from Domain.com.au with BeautifulSoup and merged them with Victorian government open data, engineering geospatial features such as distance to the nearest train station (GeoPandas, OpenRouteService API)
+- Used ANOVA tests to show that suburb and property type significantly affect weekly rent, then built and compared scikit-learn models (linear regression, decision trees, random forests, gradient boosting) to predict rental prices and classify listings into price bands
+- Applied ARIMA time-series models to forecast rental price growth across Melbourne suburbs, validated with time-series cross-validation
+- Developed a weighted liveability score for suburbs combining health, learning, safety, quality-of-life and affordability metrics
 
 - [**Code**](https://github.com/ple30/real-estate-project.git)
