@@ -1,6 +1,6 @@
 ---
-title: "Lava Flow Modelling with Barriers"
-excerpt: "Unimelb research internship: Adapting **HEC-RAS**, a GIS-based hydraulic simulation software, to model lava flow with barriers, automating the simulation workflow in Python with **rascommander** and extracting flow results along the barrier with **GeoPandas** and **xarray**."
+title: "HEC-RAS Lava Flow Modelling with Barriers"
+excerpt: "Internship: Adapting **HEC-RAS**, a GIS-based hydraulic simulation software, to model lava flow with barriers, automating the simulation workflow in Python with **rascommander** and extracting flow results along the barrier with **GeoPandas** and **xarray**."
 collection: portfolio
 date: 2025-10-30
 ---
