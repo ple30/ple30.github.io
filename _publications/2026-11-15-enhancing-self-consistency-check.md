@@ -5,7 +5,6 @@ category: conferences
 permalink: /publication/2026-11-15-enhancing-self-consistency-check 
 excerpt: 'Enhanced self-consistency checks in LLM Explanations by developing a perturbation strength measure'
 date: 2026-11-15
-venue: '(To appear) Proceedings of the 24th Annual Workshop of the Australasian Language Technology Association (ALTA 2026)'
 paperurl: 'https://doi.org/10.48550/arXiv.2609.30849'
 citation: '(To appear) Phuong Quynh Le, Kemal Kurniawan, and Jey Han Lau. (2026). &quot;Enhancing Assessment of Self-Consistency in LLM Explanations using Perturbation Strength.&quot; <i>Proceedings of the 24th Annual Workshop of the Australasian Language Technology Association (ALTA 2026)</i>.'
 ---
