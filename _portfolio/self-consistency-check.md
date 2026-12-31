@@ -1,6 +1,6 @@
 ---
 title: "Self-Consistency in LLM-generated Explanations"
-excerpt: "Enhanced self-consistency checks in **LLM** Explanations by developing a perturbation strength measure<br/><img src='/images/self-consistency-thumbnail.jpg'>"
+excerpt: "Enhanced self-consistency checks in **LLM** Explanations by developing a perturbation strength measure<br/><img src='/images/self-consistency-thumbnail.jpg' width='280' style='max-width:100%;height:auto;' alt='Self-consistency project thumbnail'>"
 collection: portfolio
 date: 2026-11-09
 ---
